@@ -835,30 +835,34 @@ body {
         grid-template-columns: 1fr;
     }
 }
+/* FRANJA ANIMADA AL FINAL DE LA INVITACIÓN */
 .franja-animada {
-    position: fixed;
-    bottom: 0;
-    left: 0;
+    position: relative;
     width: 100%;
     overflow: hidden;
-    background: rgba(0, 0, 0, 0.95);
+    background: #080808;
     border-top: 1px solid #d4af37;
     border-bottom: 1px solid #d4af37;
     padding: 15px 0;
-    z-index: 9999;
+    margin-top: 35px;
+    box-sizing: border-box;
 }
 
 .texto-movimiento {
     display: inline-block;
     white-space: nowrap;
     color: #d4af37;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bold;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
     animation: desplazamiento 18s linear infinite;
 }
 
 @keyframes desplazamiento {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
 }
