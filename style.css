@@ -703,3 +703,79 @@ body {
     z-index: 1;
     background: rgba(5, 5, 5, 0.35);
 }
+
+/* Franja de texto animado */
+.franja-animada {
+    width: 100%;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.85);
+    border-top: 1px solid #d4af37;
+    border-bottom: 1px solid #d4af37;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+
+/* Franja fija en la parte inferior de la pantalla */
+.franja-animada {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.95);
+    border-top: 1px solid #d4af37;
+    border-bottom: 1px solid #d4af37;
+    padding: 15px 0;
+    z-index: 9999;
+}
+
+/* Texto dorado en movimiento */
+.texto-movimiento {
+    display: inline-block;
+    white-space: nowrap;
+    color: #d4af37;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    animation: desplazamiento 18s linear infinite;
+}
+
+@keyframes desplazamiento {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* Texto animado de la portada inicial */
+.franja-portada {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.95);
+    border-top: 1px solid #d4af37;
+    padding: 15px 0;
+    z-index: 9999;
+}
+
+.texto-portada {
+    display: inline-block;
+    white-space: nowrap;
+    color: #d4af37;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    animation: movimiento-portada 15s linear infinite;
+}
+
+@keyframes movimiento-portada {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
