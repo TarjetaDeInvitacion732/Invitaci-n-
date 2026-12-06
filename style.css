@@ -751,8 +751,91 @@ body {
 }
 
 
-/* Texto animado de la portada inicial */
+
 .franja-portada {
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100vw;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.97);
+    border-top: 1px solid #d4af37;
+    padding: 14px 0;
+    z-index: 10000;
+    box-sizing: border-box;
+}
+
+.texto-portada {
+    display: inline-block;
+    white-space: nowrap;
+    color: #d4af37;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    animation: movimiento-portada 15s linear infinite;
+}
+
+@keyframes movimiento-portada {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Ajuste para celulares */
+@media (max-width: 600px) {
+    .franja-portada {
+        bottom: 0 !important;
+        padding: 12px 0;
+    }
+
+    .texto-portada {
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+}
+.dato h3 i {
+    color: #d4af37;
+    font-size: 20px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+
+/* DISTRIBUCIÓN HORIZONTAL DE LOS DATOS */
+.datos-evento {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+    align-items: stretch;
+    margin: 30px auto;
+}
+
+.dato {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 25px 12px;
+    border: 1px solid #d4af37;
+}
+
+/* ICONOS DORADOS */
+.dato h3 i {
+    color: #d4af37;
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+@media (max-width: 600px) {
+    .datos-evento {
+        grid-template-columns: 1fr;
+    }
+}
+.franja-animada {
     position: fixed;
     bottom: 0;
     left: 0;
@@ -760,22 +843,22 @@ body {
     overflow: hidden;
     background: rgba(0, 0, 0, 0.95);
     border-top: 1px solid #d4af37;
+    border-bottom: 1px solid #d4af37;
     padding: 15px 0;
     z-index: 9999;
 }
 
-.texto-portada {
+.texto-movimiento {
     display: inline-block;
     white-space: nowrap;
     color: #d4af37;
     font-size: 20px;
     font-weight: bold;
     letter-spacing: 4px;
-    animation: movimiento-portada 15s linear infinite;
+    animation: desplazamiento 18s linear infinite;
 }
 
-@keyframes movimiento-portada {
+@keyframes desplazamiento {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
 }
-
