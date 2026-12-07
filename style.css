@@ -683,19 +683,6 @@ body {
     margin: 25px auto;
 }
 
-/* FONDO FOTOGRÁFICO DE LA PORTADA */
-.portada {
-    background-image:
-        linear-gradient(
-            rgba(0, 0, 0, 0.78),
-            rgba(0, 0, 0, 0.82)
-        ),
-        url("instituto-huanta.webp.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
 
 /* MARCO DE LA INVITACIÓN */
 .marco-portada {
